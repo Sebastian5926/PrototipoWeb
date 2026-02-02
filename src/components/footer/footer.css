@@ -1,0 +1,27 @@
+/* src/components/Footer.module.css */
+.app-footer {
+  border-top: 1px solid rgb(30 41 59); /* border-slate-800 [web:219][web:224] */
+}
+
+.app-footer-inner {
+  max-width: 72rem; /* max-w-6xl */
+  margin-inline: auto; /* mx-auto */
+  padding: 1rem 1rem; /* py-4 px-4 */
+  display: flex; /* flex */
+  flex-direction: column; /* flex-col */
+  gap: 0.5rem; /* gap-2 */
+  font-size: 0.75rem; /* text-xs */
+  color: #94a3b8; /* text-slate-400 [web:210] */
+}
+
+@media (min-width: 768px) {
+  .app-footer-inner {
+    flex-direction: row; /* md:flex-row */
+    align-items: center; /* md:items-center */
+    justify-content: space-between; /* md:justify-between */
+  }
+}
+
+.app-footer-text {
+  /* extra ajustes si quieres (márgenes, line-height, etc.) */
+}
